@@ -1,18 +1,28 @@
-# 霖汐
+# 霖汐 Linxi Study | 安卓平板专注计时与学习陪伴
+
+把平板变成一张海边书桌。选好今天的任务，开一轮 25 分钟的番茄钟，和若霖一起自习。窗外的天色随时间变化，收工时可以回看每轮专注和任务进度。
+
+**[下载 Android 完整版](https://github.com/ruomeng260/Linxi-Study/releases/latest)** · [画面与功能](#画面与功能) · [若霖共创素材](creator-kit/README.md) · [参与开发](CONTRIBUTING.md)
+
+![霖汐实际界面：海景书桌、番茄钟、若霖和今日任务](docs/screens/day.jpg)
+
+**Linxi Study** is a Pomodoro timer and study companion for Android tablets. Plan your tasks, share a seaside desk with Ruolin, and review your focus sessions at the end of the day. The interface is in Chinese. The community build excludes the character and voice pack.
+
+## 关于这个项目
 
 霖汐是我利用业余时间给自己做的平板学习 App，开发过程中使用了 **OpenAI Codex 中的 GPT** 辅助编写代码、排查问题和完善功能。我想在学习时有一张安静的海边书桌，抬头看看时间，也能看到若霖在旁边翻书。
 
 **适配提醒：目前只在我自己的 MatePad 上验证过，不保证其他平板完全适配，也可能存在尚未发现的 Bug。**
 
-欢迎[反馈问题](https://github.com/ruomeng260/-/issues/new?template=bug.md)、分享建议，也欢迎一起画动作、做配音、改代码。
+欢迎[反馈问题](https://github.com/ruomeng260/Linxi-Study/issues/new?template=bug.md)、分享建议，也欢迎一起画动作、做配音、改代码。
 
-[下载安卓版](https://github.com/ruomeng260/-/releases/latest) · [画面与功能](#画面与功能) · [若霖共创素材](creator-kit/README.md) · [参与开发](CONTRIBUTING.md)
+如果霖汐陪你度过了一段自习时间，欢迎给项目点个 Star，或把[项目主页](https://github.com/ruomeng260/Linxi-Study)分享给一起备考的朋友。请分享官方发布页，方便大家获取新版和核对安装包。
 
 ![霖汐启动画面：若霖在月光下的海边窗前回头](docs/screens/cover.jpg)
 
 ## 下载与版本
 
-- [下载 Android 完整版](https://github.com/ruomeng260/-/releases/latest)：在发布页的 Assets 中选择 APK。完整版包含若霖的动作、贴纸和语音，角色资源采用加密封装。
+- [下载 Android 完整版](https://github.com/ruomeng260/Linxi-Study/releases/latest)：在发布页的 Assets 中选择 APK。完整版包含若霖的动作、贴纸和语音，角色资源采用加密封装。
 - **社区版**：由本仓库源码构建，不含私有角色素材。两个版本使用不同包名，学习记录不互通。
 
 ## 为什么叫霖汐和若霖
@@ -32,8 +42,6 @@
 以下为 2.2.4 完整版画面。社区版没有若霖的角色动画和语音。
 
 ### 从今天的第一轮开始
-
-![白天的海景书桌，中央是专注计时器，下方是今日任务、固定安排和音乐](docs/screens/day.jpg)
 
 点左上角设定今日目标，从「今日任务」里选一件事，或直接点表盘开始。计时中点一下暂停，再点继续。桌面下方上滑可以展开完整计划，「固定安排」适合放每周重复的学习提醒。
 
@@ -81,7 +89,7 @@
 
 ## 一起制作
 
-想给若霖设计一个新动作？可以先画「读到一半抬头看海，再低头翻书」的三个关键姿势，不必一开始就交完整视频。[共创区](creator-kit/README.md)提供旅行装三视图、Q 版设定和合成音色样本。欢迎在 [Issues](https://github.com/ruomeng260/-/issues) 贴草图或讨论想法，也可以直接提交 Pull Request。
+想给若霖设计一个新动作？可以先画「读到一半抬头看海，再低头翻书」的三个关键姿势，不必一开始就交完整视频。[共创区](creator-kit/README.md)提供旅行装三视图、Q 版设定和合成音色样本。欢迎在 [Issues](https://github.com/ruomeng260/Linxi-Study/issues) 贴草图或讨论想法，也可以直接提交 Pull Request。
 
 **共创素材仅限署名、非商业使用，禁止盗卖、转售、付费分发和其他商用。** 具体范围见[素材许可](creator-kit/LICENSE.md)。该限制不适用于 GPL 程序代码。
 

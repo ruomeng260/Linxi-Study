@@ -1,6 +1,6 @@
 # 霖汐 · 若霖非商业共创素材许可 1.0
 
-2026-12-15 · 署名：霖汐 / ruomeng260 · [项目主页](https://github.com/ruomeng260/-)
+2026-12-15 · 署名：霖汐 / ruomeng260 · [项目主页](https://github.com/ruomeng260/Linxi-Study)
 
 本许可仅覆盖本项目有权授权的 `creator-kit/` 中的设定图、音色样本、`stickers/` 下的动态表情包及 `docs/screens/` 中的展示画面，不适用于程序代码、第三方作品、模型权重或完整版中未单独公开的素材。
 
