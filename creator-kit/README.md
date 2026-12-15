@@ -2,6 +2,18 @@
 
 这套素材用于霖汐的非商业共创。使用前请阅读[素材许可](LICENSE.md)。
 
+## 看板娘若霖（Ruòlín）
+
+若霖是刚上大学的学习搭子，外向、好奇，喜欢听歌和旅行。她提醒你学习时会微微歪头、挑一下眉，带点小得意。画她催人学习的表情时，可以想象她正笑着说：「又走神啦？先做一道，我陪你。」
+
+## 动态表情包
+
+点击下方名称打开 GIF 原图。欢迎用于日常聊天和非商业二创，公开分享请保留署名与[素材许可](LICENSE.md)，禁止盗卖、转售和商用。
+
+| [听歌](stickers/listening.gif) | [晚安](stickers/sleep.gif) | [捧杯](stickers/trophy.gif) | [写字](stickers/write.gif) |
+| :---: | :---: | :---: | :---: |
+| ![听歌](stickers/listening.gif) | ![晚安](stickers/sleep.gif) | ![捧杯](stickers/trophy.gif) | ![写字](stickers/write.gif) |
+
 ## 人物设定
 
 ![若霖旅行装正面、侧面和背面](travel.png)
