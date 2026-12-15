@@ -1,0 +1,45 @@
+*.iml
+.gradle
+gradle-daemon-jvm.properties
+.idea
+.DS_Store
+build
+captures
+.externalNativeBuild
+.cxx
+local.properties
+xcuserdata
+.kotlin
+.firebender
+shared/build
+shared/google
+shared/fdroid
+androidApp/google
+shared/src/commonMain/composeResources/files/aboutlibraries.json
+.claude/settings.local.json
+
+# fastlane
+fastlane/play-store-key.json
+fastlane/report.xml
+fastlane/Preview.html
+
+# release signing
+keystore.properties
+*.keystore
+*.jks
+
+# Local artwork, voice takes, generated media and signing material
+/private-media/
+/design/
+/cubism-runtime/
+/shared/src/androidMain/assets/*.lxp*
+/shared/src/androidMain/res/drawable-nodpi/study_launcher_*.png
+/shared/src/androidMain/res/raw/ruolin_*
+/shared/src/androidMain/res/raw/jingxue_voice_*
+/shared/src/androidMain/assets/study-companion/
+/androidApp/src/main/res/drawable-nodpi/study_startup_*
+*.apk
+*.aab
+*.p12
+.env
+.env.*

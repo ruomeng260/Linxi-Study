@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Jingxue.Splash.Base" parent="Theme.Goodtime.Splash">
+        <item name="android:windowBackground">#172E63</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="windowSplashScreenBackground">#172E63</item>
+    </style>
+    <style name="Theme.Jingxue.Splash" parent="Theme.Jingxue.Splash.Base" />
+</resources>
